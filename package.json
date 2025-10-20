@@ -1,0 +1,19 @@
+{
+  "name": "webrtc-relay-server",
+  "version": "1.0.0",
+  "description": "A WebRTC relay server for room-based peer connections",
+  "main": "server.ts",
+  "scripts": {
+    "start": "bun run server.ts",
+    "dev": "bun --watch server.ts"
+  },
+  "keywords": [
+    "webrtc",
+    "websocket",
+    "relay",
+    "bun",
+    "signaling"
+  ],
+  "author": "",
+  "license": "MIT"
+}
